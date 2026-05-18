@@ -1,0 +1,206 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slide-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Oct_9_2025_09_57_05_PM_1.png",
+            "image_overlay_opacity": 0,
+            "heading": "Shop Now",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-left",
+            "text_alignment": "left",
+            "text_alignment_mobile": "left",
+            "color_scheme": "scheme-2"
+          }
+        }
+      },
+      "block_order": [
+        "slide-0"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "featured-collection-0": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "frontpage",
+        "products_to_show": 25,
+        "title": "Trending Product",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-2",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_collection_4N3BT9": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "mosquito-racket",
+        "products_to_show": 4,
+        "title": "Trending Product",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_WMbfL8": {
+      "type": "featured-product",
+      "blocks": {
+        "rating_xEQdRk": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "custom_liquid_QmRNnP": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<!-- Social Proof Badge with Fade Animation -->\n<div class=\"sp-social-bar\">\n  <div class=\"sp-social-bar__avatars\">\n    <img src=\"https://randomuser.me/api/portraits/women/44.jpg\" alt=\"Customer\">\n    <img src=\"https://randomuser.me/api/portraits/men/32.jpg\" alt=\"Customer\">\n    <img src=\"https://randomuser.me/api/portraits/women/68.jpg\" alt=\"Customer\">\n    <span class=\"sp-social-bar__plus\">+</span>\n  </div>\n  <p class=\"sp-social-bar__text\">\n    7000+ Happy Customers | Limited Time Offer!\n  </p>\n</div>\n\n<style>\n  @keyframes blink {\n    0%, 100% {\n      opacity: 1;\n    }\n    50% {\n      opacity: 0.7;\n    }\n  }\n\n  .sp-social-bar {\n    display: inline-flex;\n    align-items: center;\n    gap: 12px;\n    background: #2d2660;\n    border-radius: 999px;\n    padding: 8px 16px 8px 8px;\n    margin: 0;\n    animation: blink 1.5s ease-in-out infinite;\n  }\n\n  .sp-social-bar__avatars {\n    display: flex;\n    align-items: center;\n    flex-shrink: 0;\n  }\n\n  .sp-social-bar__avatars img {\n    width: 34px;\n    height: 34px;\n    border-radius: 50%;\n    border: 2px solid #2d2660;\n    object-fit: cover;\n    margin-left: -10px;\n    background: #4f46c8;\n  }\n\n  .sp-social-bar__avatars img:first-child {\n    margin-left: 0;\n  }\n\n  .sp-social-bar__plus {\n    width: 34px;\n    height: 34px;\n    border-radius: 50%;\n    background: #4f46c8;\n    border: 2px solid #2d2660;\n    margin-left: -10px;\n    color: #fff;\n    font-size: 16px;\n    font-weight: 700;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    flex-shrink: 0;\n  }\n\n  .sp-social-bar__text {\n    color: #fff;\n    font-size: 13px;\n    font-weight: 600;\n    line-height: 1.3;\n    margin: 0;\n  }\n</style>"
+          }
+        },
+        "text_L6M6T6": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_VBkBLh": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2"
+          }
+        },
+        "price_gxmUtY": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_hpc3aj": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_DXVpC3": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_4rcKBz": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "custom_liquid_fj3yxX": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "custom_liquid": "<!-- Reviews Section -->\n<div class=\"bd-reviews-section\">\n  <h2 class=\"bd-reviews-section__heading\">WHAT OUR CUSTOMERS SAYS FOR US!!</h2>\n  <div class=\"bd-reviews-section__summary\">\n    <span class=\"bd-reviews-section__rating\">4.9</span>\n    <span class=\"bd-reviews-section__stars\">★★★★★</span>\n    <span class=\"bd-reviews-section__count\">(1,450+ Verified Reviews)</span>\n  </div>\n  <div class=\"bd-reviews-slider-wrapper\">\n    <div class=\"bd-reviews-slider\" id=\"bd-reviews-slider\">\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Quality is amazing! Karachi mein itni jaldi delivery ki umeed nahi thi. Packaging bhi bohat secure thi.\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">SA</div>\n          <div><div class=\"bd-review-card__name\">Sana Ahmed</div><div class=\"bd-review-card__location\">Karachi, PK</div></div>\n        </div>\n      </div>\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Best online shopping experience. Product bilkul waisa hi hai jaisa pictures mein dikhaya gaya tha. 10/10!\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">BR</div>\n          <div><div class=\"bd-review-card__name\">Bilal Raza</div><div class=\"bd-review-card__location\">Lahore, PK</div></div>\n        </div>\n      </div>\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Customer service bohat achi hai. Size issue tha, unho ne foran exchange kar diya. Bohat shukriya!\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">HM</div>\n          <div><div class=\"bd-review-card__name\">Hina Malik</div><div class=\"bd-review-card__location\">Islamabad, PK</div></div>\n        </div>\n      </div>\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Highly recommended! Premium quality at a very reasonable price. Delivery was on time.\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">UK</div>\n          <div><div class=\"bd-review-card__name\">Umer Khan</div><div class=\"bd-review-card__location\">Peshawar, PK</div></div>\n        </div>\n      </div>\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Quality is amazing! Karachi mein itni jaldi delivery ki umeed nahi thi. Packaging bhi bohat secure thi.\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">SA</div>\n          <div><div class=\"bd-review-card__name\">Sana Ahmed</div><div class=\"bd-review-card__location\">Karachi, PK</div></div>\n        </div>\n      </div>\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Best online shopping experience. Product bilkul waisa hi hai jaisa pictures mein dikhaya gaya tha. 10/10!\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">BR</div>\n          <div><div class=\"bd-review-card__name\">Bilal Raza</div><div class=\"bd-review-card__location\">Lahore, PK</div></div>\n        </div>\n      </div>\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Customer service bohat achi hai. Size issue tha, unho ne foran exchange kar diya. Bohat shukriya!\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">HM</div>\n          <div><div class=\"bd-review-card__name\">Hina Malik</div><div class=\"bd-review-card__location\">Islamabad, PK</div></div>\n        </div>\n      </div>\n      <div class=\"bd-review-card\">\n        <div class=\"bd-review-card__top\">\n          <span class=\"bd-review-card__stars\">★★★★★</span>\n          <span class=\"bd-review-card__verified\">✓ Verified Purchase</span>\n        </div>\n        <p class=\"bd-review-card__text\">\"Highly recommended! Premium quality at a very reasonable price. Delivery was on time.\"</p>\n        <div class=\"bd-review-card__author\">\n          <div class=\"bd-review-card__avatar\">UK</div>\n          <div><div class=\"bd-review-card__name\">Umer Khan</div><div class=\"bd-review-card__location\">Peshawar, PK</div></div>\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n/* Review Slider Container */\n.bd-reviews-slider-wrapper {\n  overflow: hidden;\n  width: 100%;\n  padding: 20px 0;\n}\n\n.bd-reviews-slider {\n  display: grid;\n  grid-template-columns: repeat(8, 1fr);\n  gap: 20px;\n  animation: bd-slider-scroll 8s linear infinite;\n  width: auto;\n}\n\n.bd-reviews-slider:hover {\n  animation-play-state: paused;\n}\n\n@keyframes bd-slider-scroll {\n  0% {\n    transform: translateX(0);\n  }\n  100% {\n    transform: translateX(-50%);\n  }\n}\n\n/* Review Card Styling */\n.bd-review-card {\n  background: #fff;\n  border: 1px solid #e0e0e0;\n  border-radius: 8px;\n  padding: 20px;\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);\n  transition: box-shadow 0.3s ease, transform 0.3s ease;\n  display: flex;\n  flex-direction: column;\n  min-height: 300px;\n  min-width: 280px;\n}\n\n.bd-review-card:hover {\n  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);\n  transform: translateY(-2px);\n}\n\n.bd-review-card__top {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 12px;\n}\n\n.bd-review-card__stars {\n  font-size: 14px;\n  color: #ffc107;\n  letter-spacing: 1px;\n}\n\n.bd-review-card__verified {\n  font-size: 12px;\n  color: #4CAF50;\n  font-weight: 500;\n}\n\n.bd-review-card__text {\n  font-size: 14px;\n  line-height: 1.6;\n  color: #333;\n  margin: 12px 0;\n  flex-grow: 1;\n}\n\n.bd-review-card__author {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin-top: auto;\n  padding-top: 12px;\n  border-top: 1px solid #f0f0f0;\n}\n\n.bd-review-card__avatar {\n  width: 40px;\n  height: 40px;\n  border-radius: 50%;\n  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n  color: white;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 13px;\n  font-weight: bold;\n  flex-shrink: 0;\n}\n\n.bd-review-card__name {\n  font-size: 13px;\n  font-weight: 600;\n  color: #222;\n}\n\n.bd-review-card__location {\n  font-size: 12px;\n  color: #666;\n  margin-top: 2px;\n}\n\n/* Black Dots Animation */\n@keyframes bd-dot-animation {\n  0%, 100% { opacity: 0.3; transform: scale(0.8); }\n  50% { opacity: 1; transform: scale(1); }\n}\n\n.bd-timeline__dots span {\n  display: inline-block;\n  width: 6px;\n  height: 6px;\n  background-color: #000;\n  border-radius: 50%;\n  margin: 0 2px;\n  animation: bd-dot-animation 2s ease-in-out infinite;\n}\n\n.bd-timeline__dots span:nth-child(1) { animation-delay: 0s; }\n.bd-timeline__dots span:nth-child(2) { animation-delay: 0.15s; }\n.bd-timeline__dots span:nth-child(3) { animation-delay: 0.30s; }\n.bd-timeline__dots span:nth-child(4) { animation-delay: 0.45s; }\n.bd-timeline__dots span:nth-child(5) { animation-delay: 0.60s; }\n.bd-timeline__dots span:nth-child(6) { animation-delay: 0.75s; }\n.bd-timeline__dots span:nth-child(7) { animation-delay: 0.90s; }\n.bd-timeline__dots span:nth-child(8) { animation-delay: 1.05s; }\n.bd-timeline__dots span:nth-child(9) { animation-delay: 1.20s; }\n.bd-timeline__dots span:nth-child(10) { animation-delay: 1.35s; }\n.bd-timeline__dots span:nth-child(11) { animation-delay: 1.50s; }\n.bd-timeline__dots span:nth-child(12) { animation-delay: 1.65s; }\n</style>\n\n<script>\n(function(){\n  // Random persons count (20-70)\n  var persons = Math.floor(Math.random() * 50) + 20;\n  var el = document.getElementById('bd-persons-count');\n  if(el) el.textContent = persons;\n\n  // Dynamic dates with correct logic\n  var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];\n  var now = new Date();\n  var orderedDate = new Date(now);\n  var shippedDate = new Date(now);\n  var deliveredDate = new Date(now);\n  \n  // SHIPPED: 1-2 days after ORDERED\n  shippedDate.setDate(orderedDate.getDate() + 1);\n  \n  // DELIVERED: 3-5 days after ORDERED\n  deliveredDate.setDate(orderedDate.getDate() + 3);\n  \n  // Format dates\n  function formatDate(date) {\n    var d = date.getDate();\n    var m = months[date.getMonth()];\n    return m + ' ' + d;\n  }\n  \n  function formatShippedDate(date) {\n    var d = date.getDate();\n    var m = months[date.getMonth()];\n    var nextDay = new Date(date);\n    nextDay.setDate(nextDay.getDate() + 1);\n    return m + ' ' + d + '-' + nextDay.getDate();\n  }\n  \n  function formatDeliveredDate(date) {\n    var d = date.getDate();\n    var m = months[date.getMonth()];\n    var endDate = new Date(date);\n    endDate.setDate(endDate.getDate() + 2);\n    return m + ' ' + d + '-' + endDate.getDate();\n  }\n  \n  document.getElementById('bd-date-ordered').textContent = formatDate(orderedDate);\n  document.getElementById('bd-date-shipped').textContent = formatShippedDate(shippedDate);\n  document.getElementById('bd-date-delivered').textContent = formatDeliveredDate(deliveredDate);\n})();\n</script>"
+          }
+        },
+        "share_PAMJ4x": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "rating_xEQdRk",
+        "custom_liquid_QmRNnP",
+        "text_L6M6T6",
+        "title_VBkBLh",
+        "price_gxmUtY",
+        "variant_picker_hpc3aj",
+        "quantity_selector_DXVpC3",
+        "buy_buttons_4rcKBz",
+        "custom_liquid_fj3yxX",
+        "share_PAMJ4x"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "usb-mosquito-racket",
+        "color_scheme": "scheme-2",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "featured-collection-0",
+    "featured_collection_4N3BT9",
+    "featured_product_WMbfL8"
+  ]
+}
